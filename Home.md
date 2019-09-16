@@ -1,9 +1,6 @@
 # Welcome to the TIGERTRONS Robotics Team!
 > If You Do Something, Do Your Best and More 
 ***
-`-[--->+<]>-----.[--->+<]>-.---.-----------.+++++++++++++.----------.-[--->+<]>-.+++[->++<]>.+[--->+<]>++.+++.[-->+++++<]>+++.++[->++<]>+.-[----->+<]>++.+[->+++<]>.+++++++++++++.`
-
-***
 
 ![Robot222](http://swietek.pl/img/robotyka/222-niebieski.jpg)
 ![Robot222](http://swietek.pl/img/robotyka/wnosimy222.jpg)

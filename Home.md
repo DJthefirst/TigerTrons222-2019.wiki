@@ -1,5 +1,4 @@
 # Welcome to the TIGERTRONS Robotics Team!
-## [Programmer: Andrzej Swietek from Poland](http://swietek.pl/)
 > If You Do Something, Do Your Best and More 
 ***
 `-[--->+<]>-----.[--->+<]>-.---.-----------.+++++++++++++.----------.-[--->+<]>-.+++[->++<]>.+[--->+<]>++.+++.[-->+++++<]>+++.++[->++<]>+.-[----->+<]>++.+[->+++<]>.+++++++++++++.`
